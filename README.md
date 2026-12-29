@@ -15,6 +15,7 @@ Low-precision LLM inference · Disaggregated serving · Coding-agent sandboxes &
 | [**`silicon-agent-harness`**](https://github.com/drmysore/silicon-agent-harness) | Python · Bazel · Docker/bwrap | Scoped agent identity (HMAC-SHA256), hash-chained audit ledger, ephemeral no-egress sandboxes, monorepo/RFC/Slack KB with staleness demotion, anti-hallucination claim verifier (`5/5` caught), and content-addressed remote action cache (`180.5x` hit speedup). |
 | [**`silicon-signoff-methodology`**](https://github.com/drmysore/silicon-signoff-methodology) | Rust · Python · Bazel | Zero-dep Rust Lint/CDC/Formal/Verilator report parser, schema-driven expiring waiver registry, rule signal-to-noise ROI evaluator (`KEEP`/`TUNE`/`REMOVE`), AI-written PR evidence gate, and HTML signoff dashboard. |
 | [**`rtl-rust-cosim-bench`**](https://github.com/drmysore/rtl-rust-cosim-bench) | Rust · SystemVerilog · SVA | Bit-accurate OCP MXFP4 (`E2M1` + `E8M0`) & FP8 (`E4M3FN`) reference models, synthesizable 32-lane dot-product PE + SVA formal assertions, and differential fuzzing (`50,006` clean vectors, `0` mismatches; catches 13-bit signed overflow wraparound). |
+| [**`hdl-diagnostics-lsp`**](https://github.com/drmysore/hdl-diagnostics-lsp) | Rust · LSP · SARIF v2.1.0 | Zero-dependency SystemVerilog linter, inline expiring waiver validator (`SV001`–`SV006`), `rustc`-style caret diagnostics, SARIF v2.1.0 emitter, and stdio JSON-RPC Language Server (`initialize`, `didOpen`, `publishDiagnostics`, `hover`). |
 
 ---
 
